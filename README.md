@@ -1,9 +1,9 @@
 # Core Balanced + Gold Portfolio (60/30/10) — interactive backtest
 
-Streamlit app accompanying the **2270 Financial Modeling group assignment** of group `[MOODLE GROUP NAME]`
-(`[Member 1]`, `[Member 2]`, `[Member 3]`, `[Member 4]`, `[Member 5]`, `[Member 6]`).
+Streamlit app accompanying the **2270 Financial Modeling group assignment** of group CK
+(Lorenzo Mattia Carbognin, Vittoria Cristani, Alessandro Galli, Isabella Paltrinieri, Anna Rossi).
 
-**Live app:** `[STREAMLIT APP URL]`
+**Live app:** https://fm-60-30-10.streamlit.app/
 
 The app backtests a portfolio of US equities (SPY), US investment-grade bonds (AGG) and gold (GLD) against a
 benchmark and lets the user change the **weights, benchmark, rebalancing frequency, trading costs and sample
@@ -21,20 +21,17 @@ the prospectus. Small differences can appear only if Yahoo Finance revises its a
 |---|---|
 | `app.py` | Streamlit user interface |
 | `strategy_core.py` | Data download, backtest, performance measures (shared with the notebook) |
-| `tests/test_core.py` | Validation tests (synthetic data; no internet needed) |
-| `notebook/` | The course notebook (same engine, generates the prospectus) |
 | `requirements.txt` | Python dependencies |
 | `.streamlit/config.toml` | Theme |
 
 ## Run locally
 ```bash
-git clone [GITHUB REPOSITORY URL]
-cd <repository-folder>
+git clone https://github.com/vittoriacristani/fm-60-30-10
+cd fm-60-30-10
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py                                     # opens http://localhost:8501
 ```
-Run the tests with `pip install pytest && pytest -q`.
 
 ## Data and method (aligned with the course notebooks)
 * Monthly adjusted close prices (`interval='1mo'`, `auto_adjust=True`, i.e. total returns) from Yahoo Finance via
@@ -66,5 +63,4 @@ git push -u origin main
 
 ## Disclaimer and AI use
 Academic project; not investment advice. Backtested results are hypothetical. The code was written with the
-help of generative AI (Claude, Anthropic) and checked by the group with the tests in `tests/` and by comparison with
-the notebook output.
+help of generative AI (Claude, Anthropic) and checked by the group by comparison with the notebook output.
